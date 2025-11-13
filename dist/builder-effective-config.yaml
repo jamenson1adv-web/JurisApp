@@ -1,0 +1,15 @@
+directories:
+  output: dist
+  buildResources: public
+files:
+  - filter:
+      - build/**/*
+      - build/**/*
+      - public/main.cjs
+extraMetadata:
+  main: build/electron.js
+win:
+  target: nsis
+  icon: public/icon-512.png
+extends: react-cra
+electronVersion: 29.4.6

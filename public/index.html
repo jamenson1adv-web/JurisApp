@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="theme-color" content="#1a237e" />
+    <meta
+      name="description"
+      content="⚖️ JurisApp v5.0 — Aplicativo jurídico inteligente com sincronização local, modo offline e instalação como PWA."
+    />
+    <meta name="author" content="JurisApp Dev Team" />
+
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link rel="icon" href="%PUBLIC_URL%/icon-192.png" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/icon-512.png" />
+
+    <title>⚖️ JurisApp v5.0</title>
+
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f5f7fa;
+        color: #1a237e;
+        height: 100%;
+        overflow: hidden;
+      }
+      .loading-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        font-size: 1.4rem;
+        animation: fadeIn 1s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .progress-bar {
+        margin-top: 1rem;
+        width: 200px;
+        height: 6px;
+        background-color: #d9d9d9;
+        border-radius: 3px;
+        overflow: hidden;
+      }
+      .progress {
+        width: 60%;
+        height: 100%;
+        background-color: #1a237e;
+        animation: progressAnim 2s ease-in-out infinite alternate;
+      }
+      @keyframes progressAnim {
+        0% { width: 20%; }
+        100% { width: 100%; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>
+      <strong>⚠️ Ative o JavaScript para utilizar o JurisApp corretamente.</strong>
+    </noscript>
+
+    <div id="root">
+      <div class="loading-container">
+        <div>Carregando <b>JurisApp v5.0</b> ⚖️...</div>
+        <div class="progress-bar"><div class="progress"></div></div>
+      </div>
+    </div>
+  </body>
+</html>
